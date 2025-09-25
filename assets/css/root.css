@@ -1,0 +1,54 @@
+:root {
+    --font-sora: 'Sora', sans-serif;
+
+    --bg-main: #1A1623;
+    --bg-sec: #0E0C11;
+    --primary-color: #1A1623;
+    --cta-color: #1A1623;
+    --cta-hover: #FFC85C;
+    --new-films: #3CE6B0;
+    --text-color: #F0E9FF;
+    --grey-color: #A69CB2;
+}
+
+/* Classes utilisant directement les variables */
+.main-font-r {
+    font-family: var(--font-sora);
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.main-font-m {
+    font-family: var(--font-sora);
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.title-font-sm {
+    font-family: var(--font-sora);
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.title-font-b {
+    font-family: var(--font-sora);
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+html {
+    scrollbar-color: #1A1623 #1A1623;
+    scrollbar-width: thin;
+}
+
+main {
+    min-height: 90vh;
+}
+
+.bg-main {
+    background-color: var(--bg-main);
+}
