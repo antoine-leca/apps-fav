@@ -259,6 +259,6 @@
             </div>
         </div>
     </main>
-    <?php require_once "../components/AppFooter.php" ?>
+    <?php require_once "../../components/AppFooter.php" ?>
 </body>
 </html>
